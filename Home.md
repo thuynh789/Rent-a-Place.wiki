@@ -1,1 +1,1 @@
-Welcome to the Airbnb-Clone wiki!
+Welcome to the Rent-A-Place wiki!
