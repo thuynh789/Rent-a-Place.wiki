@@ -16,7 +16,7 @@ store = {
     singleSpot: {
       spotData,
       SpotImages: [imagesData],
-      Owner: {
+      User: {
         ownerData,
       },
     },
