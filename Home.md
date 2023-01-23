@@ -1,1 +1,1 @@
-Welcome to the Rent-A-Place wiki!
+Welcome to the Rent-a-Place wiki!
