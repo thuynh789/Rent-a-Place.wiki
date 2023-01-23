@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/thuynh789/Rent-A-Place/main/images/airbnb_dbdiagram.png)
